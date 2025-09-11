@@ -62,3 +62,14 @@ cd hailo_hands_on_docker
 	- [Hailo-8 Jupyter Lab](http://localhost:8888/lab?token=hailo8-docker)
 
 
+
+### Memo..
+Save docker image to a file
+```sh
+docker save ubuntu:22.04 | gzip > docker_u2204.tgz
+```
+
+Load docker image from a file
+```sh
+docker load < docker_u2204.tgz
+```

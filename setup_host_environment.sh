@@ -21,8 +21,10 @@ sudo apt install -y \
 . ${TUTORIAL_ROOT}/scripts/setup_hailo8_pcie_driver.sh
 . ${TUTORIAL_ROOT}/scripts/setup_intel_gpu_drivers.sh
 
-# Microsoft Visual Studio Codeをインストール
-DEBIAN_FRONTEND=nointeractive sudo dpkg -i ${TUTORIAL_ROOT}/additional_packages/*.deb
+# Microsoft Visual Studio Codeを等をインストール (if it exists)
+if [ ! -d "${TUTORIAL_ROOT}/additional_packages" ]; then
+  DEBIAN_FRONTEND=nointeractive sudo dpkg -i ${TUTORIAL_ROOT}/additional_packages/*.deb
+fi
 
 sudo usermod -aG docker $(whoami)
 newgrp docker
