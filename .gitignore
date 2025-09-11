@@ -1,0 +1,12 @@
+additional_packages/
+__pycache__/
+cache/
+neo/
+.ipynb_checkpoints/
+
+kernel.errors.txt
+quantized_model.*
+resnet50.bin
+resnet50.xml
+hailort.log
+
