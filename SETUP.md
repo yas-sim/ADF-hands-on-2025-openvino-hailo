@@ -10,6 +10,7 @@ Host OS is should be the Ubuntu 24.04.
 ./setup_host_environment.sh
 ```
 - Select 'Y' for DKMS question
+- Select 'Y' for Intel Graphics driver GPG signature overwrite
 - Select 'Y' for Microsoft Visual Studio Code repository adding question
 
 
